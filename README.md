@@ -1,3 +1,9 @@
+## Edited by DeputyRyan (SantosMods.dev)
+
+### Credits:
+
+* ESX: https://github.com/esx-framework for the first version.
+
 # esx_vehicleshop
 
 ESX Vehicle Shop adds an vehicle shop to the game, where employeed players can sell vehicles to other players. You can also disable the job part so any player can buy vehicles with a menu based interaction.
@@ -8,28 +14,14 @@ ESX Vehicle Shop adds an vehicle shop to the game, where employeed players can s
   * No need to download other resources
 
 * Player management (the car dealer job): billing, boss actions and more!
-  * [esx_society](https://github.com/esx-framework/esx_society)
-  * [esx_billing](https://github.com/esx-framework/esx_billing)
-  * [esx_addonaccount](https://github.com/esx-framework/esx_addonaccount)
-  * [esx_addoninventory](https://github.com/esx-framework/esx_addoninventory)
+  * [esx_society](https://github.com/esx-framework/ESX-Legacy-Addons/tree/main/%5Besx_addons%5D/esx_society)
+  * [esx_billing](https://github.com/esx-framework/ESX-Legacy-Addons/tree/main/%5Besx_addons%5D/esx_billing)
+  * [esx_addonaccount](https://github.com/esx-framework/ESX-Legacy-Addons/tree/main/%5Besx_addons%5D/esx_addonaccount)
+  * [esx_addoninventory](https://github.com/esx-framework/ESX-Legacy-Addons/tree/main/%5Besx_addons%5D/esx_addoninventory)
   * [cron](https://github.com/esx-framework/esx_core/tree/main/%5Bcore%5D/cron)
 
-## Download & Installation
 
-### Using [fvm](https://github.com/qlaffont/fvm-installer)
-
-```
-fvm install --save --folder=esx esx-org/esx_vehicleshop
-```
-
-### Using Git
-
-```
-cd resources
-git clone https://github.com/esx-framework/esx_vehicleshop [esx]/esx_vehicleshop
-```
-
-### Manually
+## Download & Installation Manually
 
 - Download https://github.com/esx-framework/esx_vehicleshop/archive/refs/heads/main.zip
 - Put it in the `[esx]` directory
@@ -41,6 +33,7 @@ git clone https://github.com/esx-framework/esx_vehicleshop [esx]/esx_vehicleshop
 
 ```
 start esx_vehicleshop
+
 ```
 - If you want player management you have to set `Config.EnablePlayerManagement` to `true` in `config.lua`
 
